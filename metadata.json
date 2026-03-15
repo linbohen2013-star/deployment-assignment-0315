@@ -1,0 +1,5 @@
+{
+  "name": "Photo Map Explorer",
+  "description": "Upload photos to visualize their capture locations on an interactive map using EXIF data.",
+  "requestFramePermissions": []
+}
